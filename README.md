@@ -26,7 +26,7 @@ No third-party Python packages are required.
 ```bash
 pkg update
 pkg install python git -y
-git clone https://github.com/YOUR-USERNAME/termux-toolkit.git
+git clone https://github.com/kimia8553/termux-toolkit.git
 cd termux-toolkit
 python main.py
 ```
