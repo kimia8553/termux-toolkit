@@ -31,7 +31,7 @@ cd termux-toolkit
 python main.py
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username after creating the repository.
+Replace `kimia8553` with your GitHub username after creating the repository.
 
 ## Run
 
